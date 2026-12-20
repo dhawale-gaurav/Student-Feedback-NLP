@@ -1,0 +1,601 @@
+student_id,text,sentiment,label
+S01,The lectures in Algorithms were very clear and helpful for understanding core concepts. (Student 1 review note 1),Positive,2
+S01,I really enjoyed the assignments during Machine Learning because the explanations were thorough. (Student 1 review note 2),Positive,2
+S01,The coding projects in Linear Algebra were very clear and helpful for understanding core concepts. (Student 1 review note 3),Positive,2
+S01,The course slides in Operating Systems were very clear and helpful for understanding core concepts. (Student 1 review note 4),Positive,2
+S01,The lectures in Data Structures were very clear and helpful for understanding core concepts. (Student 1 review note 5),Positive,2
+S01,I really enjoyed the assignments during Linear Algebra because the explanations were thorough. (Student 1 review note 6),Positive,2
+S01,The course slides in Machine Learning were very clear and helpful for understanding core concepts. (Student 1 review note 7),Positive,2
+S01,"Great experience with Operating Systems, especially how well structured the assignments turned out to be. (Student 1 review note 8)",Positive,2
+S01,Professor made Machine Learning engaging and the lectures improved my practical skills significantly. (Student 1 review note 9),Positive,2
+S01,"Great experience with Algorithms, especially how well structured the grading criteria turned out to be. (Student 1 review note 10)",Positive,2
+S01,I struggled with Algorithms because the assignments felt rushed and poorly organized. (Student 1 review note 1),Negative,0
+S01,The lectures in Operating Systems were confusing and lacked proper documentation or guidance. (Student 1 review note 2),Negative,0
+S01,The grading criteria in Algorithms were confusing and lacked proper documentation or guidance. (Student 1 review note 3),Negative,0
+S01,"Very disappointed with the lectures in Operating Systems, the expectations were never clear. (Student 1 review note 4)",Negative,0
+S01,The lab sessions in Data Structures were confusing and lacked proper documentation or guidance. (Student 1 review note 5),Negative,0
+S01,"Very disappointed with the coding projects in Linear Algebra, the expectations were never clear. (Student 1 review note 6)",Negative,0
+S01,"Very disappointed with the course slides in Machine Learning, the expectations were never clear. (Student 1 review note 7)",Negative,0
+S01,The lectures in Machine Learning were confusing and lacked proper documentation or guidance. (Student 1 review note 8),Negative,0
+S01,"Very disappointed with the lectures in Machine Learning, the expectations were never clear. (Student 1 review note 9)",Negative,0
+S01,The lab sessions in Algorithms were confusing and lacked proper documentation or guidance. (Student 1 review note 10),Negative,0
+S01,Attendance and coding projects for Algorithms were recorded every week throughout the semester. (Student 1 review note 1),Neutral,1
+S01,We completed the grading criteria in Algorithms according to the weekly schedule. (Student 1 review note 2),Neutral,1
+S01,We completed the coding projects in Algorithms according to the weekly schedule. (Student 1 review note 3),Neutral,1
+S01,The course slides for Machine Learning covered the standard topics listed in the university curriculum. (Student 1 review note 4),Neutral,1
+S01,We completed the assignments in Operating Systems according to the weekly schedule. (Student 1 review note 5),Neutral,1
+S01,Attendance and grading criteria for Linear Algebra were recorded every week throughout the semester. (Student 1 review note 6),Neutral,1
+S01,We completed the coding projects in Algorithms according to the weekly schedule. (Student 1 review note 7),Neutral,1
+S01,The assignments for Data Structures covered the standard topics listed in the university curriculum. (Student 1 review note 8),Neutral,1
+S01,Algorithms included regular lab sessions that followed the textbook chapters closely. (Student 1 review note 9),Neutral,1
+S01,The assignments for Linear Algebra covered the standard topics listed in the university curriculum. (Student 1 review note 10),Neutral,1
+S02,Professor made Operating Systems engaging and the assignments improved my practical skills significantly. (Student 2 review note 1),Positive,2
+S02,"Great experience with Operating Systems, especially how well structured the coding projects turned out to be. (Student 2 review note 2)",Positive,2
+S02,I really enjoyed the grading criteria during Machine Learning because the explanations were thorough. (Student 2 review note 3),Positive,2
+S02,I really enjoyed the coding projects during Linear Algebra because the explanations were thorough. (Student 2 review note 4),Positive,2
+S02,Professor made Linear Algebra engaging and the coding projects improved my practical skills significantly. (Student 2 review note 5),Positive,2
+S02,"Great experience with Operating Systems, especially how well structured the course slides turned out to be. (Student 2 review note 6)",Positive,2
+S02,Professor made Machine Learning engaging and the assignments improved my practical skills significantly. (Student 2 review note 7),Positive,2
+S02,"Great experience with Data Structures, especially how well structured the lectures turned out to be. (Student 2 review note 8)",Positive,2
+S02,The assignments in Machine Learning were very clear and helpful for understanding core concepts. (Student 2 review note 9),Positive,2
+S02,"Great experience with Data Structures, especially how well structured the course slides turned out to be. (Student 2 review note 10)",Positive,2
+S02,The workload for Linear Algebra was overwhelming and the lab sessions did not match the syllabus. (Student 2 review note 1),Negative,0
+S02,The workload for Algorithms was overwhelming and the course slides did not match the syllabus. (Student 2 review note 2),Negative,0
+S02,The coding projects in Data Structures were confusing and lacked proper documentation or guidance. (Student 2 review note 3),Negative,0
+S02,"Very disappointed with the coding projects in Algorithms, the expectations were never clear. (Student 2 review note 4)",Negative,0
+S02,The grading criteria in Operating Systems were confusing and lacked proper documentation or guidance. (Student 2 review note 5),Negative,0
+S02,I struggled with Data Structures because the lab sessions felt rushed and poorly organized. (Student 2 review note 6),Negative,0
+S02,"Very disappointed with the course slides in Machine Learning, the expectations were never clear. (Student 2 review note 7)",Negative,0
+S02,The coding projects in Algorithms were confusing and lacked proper documentation or guidance. (Student 2 review note 8),Negative,0
+S02,I struggled with Algorithms because the assignments felt rushed and poorly organized. (Student 2 review note 9),Negative,0
+S02,I struggled with Linear Algebra because the course slides felt rushed and poorly organized. (Student 2 review note 10),Negative,0
+S02,The course slides for Algorithms covered the standard topics listed in the university curriculum. (Student 2 review note 1),Neutral,1
+S02,Attendance and lectures for Data Structures were recorded every week throughout the semester. (Student 2 review note 2),Neutral,1
+S02,Machine Learning included regular grading criteria that followed the textbook chapters closely. (Student 2 review note 3),Neutral,1
+S02,The assignments for Linear Algebra covered the standard topics listed in the university curriculum. (Student 2 review note 4),Neutral,1
+S02,The lectures for Operating Systems covered the standard topics listed in the university curriculum. (Student 2 review note 5),Neutral,1
+S02,The course slides for Machine Learning covered the standard topics listed in the university curriculum. (Student 2 review note 6),Neutral,1
+S02,We completed the coding projects in Operating Systems according to the weekly schedule. (Student 2 review note 7),Neutral,1
+S02,We completed the grading criteria in Linear Algebra according to the weekly schedule. (Student 2 review note 8),Neutral,1
+S02,Attendance and assignments for Linear Algebra were recorded every week throughout the semester. (Student 2 review note 9),Neutral,1
+S02,We completed the coding projects in Algorithms according to the weekly schedule. (Student 2 review note 10),Neutral,1
+S03,"Great experience with Algorithms, especially how well structured the coding projects turned out to be. (Student 3 review note 1)",Positive,2
+S03,"Great experience with Operating Systems, especially how well structured the course slides turned out to be. (Student 3 review note 2)",Positive,2
+S03,The assignments in Machine Learning were very clear and helpful for understanding core concepts. (Student 3 review note 3),Positive,2
+S03,The grading criteria in Data Structures were very clear and helpful for understanding core concepts. (Student 3 review note 4),Positive,2
+S03,I really enjoyed the course slides during Machine Learning because the explanations were thorough. (Student 3 review note 5),Positive,2
+S03,The lectures in Data Structures were very clear and helpful for understanding core concepts. (Student 3 review note 6),Positive,2
+S03,I really enjoyed the lectures during Data Structures because the explanations were thorough. (Student 3 review note 7),Positive,2
+S03,Professor made Linear Algebra engaging and the lectures improved my practical skills significantly. (Student 3 review note 8),Positive,2
+S03,I really enjoyed the grading criteria during Operating Systems because the explanations were thorough. (Student 3 review note 9),Positive,2
+S03,I really enjoyed the course slides during Machine Learning because the explanations were thorough. (Student 3 review note 10),Positive,2
+S03,The workload for Operating Systems was overwhelming and the assignments did not match the syllabus. (Student 3 review note 1),Negative,0
+S03,The workload for Data Structures was overwhelming and the assignments did not match the syllabus. (Student 3 review note 2),Negative,0
+S03,The coding projects in Operating Systems were confusing and lacked proper documentation or guidance. (Student 3 review note 3),Negative,0
+S03,"Very disappointed with the lab sessions in Operating Systems, the expectations were never clear. (Student 3 review note 4)",Negative,0
+S03,The workload for Data Structures was overwhelming and the coding projects did not match the syllabus. (Student 3 review note 5),Negative,0
+S03,The lectures in Operating Systems were confusing and lacked proper documentation or guidance. (Student 3 review note 6),Negative,0
+S03,"Very disappointed with the lectures in Machine Learning, the expectations were never clear. (Student 3 review note 7)",Negative,0
+S03,I struggled with Linear Algebra because the assignments felt rushed and poorly organized. (Student 3 review note 8),Negative,0
+S03,The workload for Operating Systems was overwhelming and the assignments did not match the syllabus. (Student 3 review note 9),Negative,0
+S03,I struggled with Operating Systems because the grading criteria felt rushed and poorly organized. (Student 3 review note 10),Negative,0
+S03,We completed the lectures in Operating Systems according to the weekly schedule. (Student 3 review note 1),Neutral,1
+S03,The lectures for Linear Algebra covered the standard topics listed in the university curriculum. (Student 3 review note 2),Neutral,1
+S03,The lectures for Machine Learning covered the standard topics listed in the university curriculum. (Student 3 review note 3),Neutral,1
+S03,We completed the lab sessions in Operating Systems according to the weekly schedule. (Student 3 review note 4),Neutral,1
+S03,Attendance and assignments for Operating Systems were recorded every week throughout the semester. (Student 3 review note 5),Neutral,1
+S03,The assignments for Operating Systems covered the standard topics listed in the university curriculum. (Student 3 review note 6),Neutral,1
+S03,The lab sessions for Algorithms covered the standard topics listed in the university curriculum. (Student 3 review note 7),Neutral,1
+S03,Attendance and grading criteria for Operating Systems were recorded every week throughout the semester. (Student 3 review note 8),Neutral,1
+S03,Attendance and assignments for Machine Learning were recorded every week throughout the semester. (Student 3 review note 9),Neutral,1
+S03,Data Structures included regular assignments that followed the textbook chapters closely. (Student 3 review note 10),Neutral,1
+S04,The coding projects in Algorithms were very clear and helpful for understanding core concepts. (Student 4 review note 1),Positive,2
+S04,The lectures in Linear Algebra were very clear and helpful for understanding core concepts. (Student 4 review note 2),Positive,2
+S04,"Great experience with Linear Algebra, especially how well structured the course slides turned out to be. (Student 4 review note 3)",Positive,2
+S04,I really enjoyed the lectures during Linear Algebra because the explanations were thorough. (Student 4 review note 4),Positive,2
+S04,The assignments in Data Structures were very clear and helpful for understanding core concepts. (Student 4 review note 5),Positive,2
+S04,The coding projects in Machine Learning were very clear and helpful for understanding core concepts. (Student 4 review note 6),Positive,2
+S04,"Great experience with Linear Algebra, especially how well structured the lectures turned out to be. (Student 4 review note 7)",Positive,2
+S04,I really enjoyed the course slides during Linear Algebra because the explanations were thorough. (Student 4 review note 8),Positive,2
+S04,The course slides in Data Structures were very clear and helpful for understanding core concepts. (Student 4 review note 9),Positive,2
+S04,"Great experience with Linear Algebra, especially how well structured the coding projects turned out to be. (Student 4 review note 10)",Positive,2
+S04,"Very disappointed with the grading criteria in Machine Learning, the expectations were never clear. (Student 4 review note 1)",Negative,0
+S04,"Very disappointed with the assignments in Algorithms, the expectations were never clear. (Student 4 review note 2)",Negative,0
+S04,The workload for Algorithms was overwhelming and the assignments did not match the syllabus. (Student 4 review note 3),Negative,0
+S04,The workload for Data Structures was overwhelming and the grading criteria did not match the syllabus. (Student 4 review note 4),Negative,0
+S04,The lab sessions in Linear Algebra were confusing and lacked proper documentation or guidance. (Student 4 review note 5),Negative,0
+S04,The lectures in Linear Algebra were confusing and lacked proper documentation or guidance. (Student 4 review note 6),Negative,0
+S04,I struggled with Algorithms because the course slides felt rushed and poorly organized. (Student 4 review note 7),Negative,0
+S04,I struggled with Data Structures because the grading criteria felt rushed and poorly organized. (Student 4 review note 8),Negative,0
+S04,I struggled with Algorithms because the grading criteria felt rushed and poorly organized. (Student 4 review note 9),Negative,0
+S04,I struggled with Linear Algebra because the lab sessions felt rushed and poorly organized. (Student 4 review note 10),Negative,0
+S04,Linear Algebra included regular course slides that followed the textbook chapters closely. (Student 4 review note 1),Neutral,1
+S04,The coding projects for Linear Algebra covered the standard topics listed in the university curriculum. (Student 4 review note 2),Neutral,1
+S04,Data Structures included regular coding projects that followed the textbook chapters closely. (Student 4 review note 3),Neutral,1
+S04,We completed the grading criteria in Data Structures according to the weekly schedule. (Student 4 review note 4),Neutral,1
+S04,The coding projects for Linear Algebra covered the standard topics listed in the university curriculum. (Student 4 review note 5),Neutral,1
+S04,We completed the grading criteria in Algorithms according to the weekly schedule. (Student 4 review note 6),Neutral,1
+S04,We completed the coding projects in Algorithms according to the weekly schedule. (Student 4 review note 7),Neutral,1
+S04,We completed the coding projects in Algorithms according to the weekly schedule. (Student 4 review note 8),Neutral,1
+S04,Attendance and grading criteria for Data Structures were recorded every week throughout the semester. (Student 4 review note 9),Neutral,1
+S04,The coding projects for Operating Systems covered the standard topics listed in the university curriculum. (Student 4 review note 10),Neutral,1
+S05,Professor made Data Structures engaging and the lectures improved my practical skills significantly. (Student 5 review note 1),Positive,2
+S05,Professor made Algorithms engaging and the assignments improved my practical skills significantly. (Student 5 review note 2),Positive,2
+S05,I really enjoyed the coding projects during Operating Systems because the explanations were thorough. (Student 5 review note 3),Positive,2
+S05,"Great experience with Data Structures, especially how well structured the course slides turned out to be. (Student 5 review note 4)",Positive,2
+S05,The lectures in Machine Learning were very clear and helpful for understanding core concepts. (Student 5 review note 5),Positive,2
+S05,The grading criteria in Linear Algebra were very clear and helpful for understanding core concepts. (Student 5 review note 6),Positive,2
+S05,I really enjoyed the lab sessions during Machine Learning because the explanations were thorough. (Student 5 review note 7),Positive,2
+S05,The grading criteria in Algorithms were very clear and helpful for understanding core concepts. (Student 5 review note 8),Positive,2
+S05,The grading criteria in Machine Learning were very clear and helpful for understanding core concepts. (Student 5 review note 9),Positive,2
+S05,I really enjoyed the coding projects during Data Structures because the explanations were thorough. (Student 5 review note 10),Positive,2
+S05,"Very disappointed with the course slides in Operating Systems, the expectations were never clear. (Student 5 review note 1)",Negative,0
+S05,I struggled with Machine Learning because the assignments felt rushed and poorly organized. (Student 5 review note 2),Negative,0
+S05,I struggled with Data Structures because the lab sessions felt rushed and poorly organized. (Student 5 review note 3),Negative,0
+S05,I struggled with Algorithms because the coding projects felt rushed and poorly organized. (Student 5 review note 4),Negative,0
+S05,The workload for Machine Learning was overwhelming and the coding projects did not match the syllabus. (Student 5 review note 5),Negative,0
+S05,"Very disappointed with the assignments in Data Structures, the expectations were never clear. (Student 5 review note 6)",Negative,0
+S05,The workload for Operating Systems was overwhelming and the lectures did not match the syllabus. (Student 5 review note 7),Negative,0
+S05,I struggled with Operating Systems because the assignments felt rushed and poorly organized. (Student 5 review note 8),Negative,0
+S05,"Very disappointed with the grading criteria in Machine Learning, the expectations were never clear. (Student 5 review note 9)",Negative,0
+S05,I struggled with Machine Learning because the lectures felt rushed and poorly organized. (Student 5 review note 10),Negative,0
+S05,Attendance and grading criteria for Algorithms were recorded every week throughout the semester. (Student 5 review note 1),Neutral,1
+S05,The grading criteria for Algorithms covered the standard topics listed in the university curriculum. (Student 5 review note 2),Neutral,1
+S05,Attendance and coding projects for Linear Algebra were recorded every week throughout the semester. (Student 5 review note 3),Neutral,1
+S05,Data Structures included regular lectures that followed the textbook chapters closely. (Student 5 review note 4),Neutral,1
+S05,Linear Algebra included regular assignments that followed the textbook chapters closely. (Student 5 review note 5),Neutral,1
+S05,Data Structures included regular lectures that followed the textbook chapters closely. (Student 5 review note 6),Neutral,1
+S05,Attendance and grading criteria for Algorithms were recorded every week throughout the semester. (Student 5 review note 7),Neutral,1
+S05,Attendance and course slides for Linear Algebra were recorded every week throughout the semester. (Student 5 review note 8),Neutral,1
+S05,The lab sessions for Linear Algebra covered the standard topics listed in the university curriculum. (Student 5 review note 9),Neutral,1
+S05,We completed the grading criteria in Data Structures according to the weekly schedule. (Student 5 review note 10),Neutral,1
+S06,"Great experience with Linear Algebra, especially how well structured the lectures turned out to be. (Student 6 review note 1)",Positive,2
+S06,I really enjoyed the grading criteria during Operating Systems because the explanations were thorough. (Student 6 review note 2),Positive,2
+S06,The coding projects in Algorithms were very clear and helpful for understanding core concepts. (Student 6 review note 3),Positive,2
+S06,Professor made Data Structures engaging and the coding projects improved my practical skills significantly. (Student 6 review note 4),Positive,2
+S06,Professor made Algorithms engaging and the course slides improved my practical skills significantly. (Student 6 review note 5),Positive,2
+S06,"Great experience with Operating Systems, especially how well structured the grading criteria turned out to be. (Student 6 review note 6)",Positive,2
+S06,Professor made Machine Learning engaging and the course slides improved my practical skills significantly. (Student 6 review note 7),Positive,2
+S06,I really enjoyed the lab sessions during Operating Systems because the explanations were thorough. (Student 6 review note 8),Positive,2
+S06,I really enjoyed the course slides during Linear Algebra because the explanations were thorough. (Student 6 review note 9),Positive,2
+S06,Professor made Linear Algebra engaging and the lab sessions improved my practical skills significantly. (Student 6 review note 10),Positive,2
+S06,The grading criteria in Algorithms were confusing and lacked proper documentation or guidance. (Student 6 review note 1),Negative,0
+S06,I struggled with Linear Algebra because the lab sessions felt rushed and poorly organized. (Student 6 review note 2),Negative,0
+S06,"Very disappointed with the lab sessions in Operating Systems, the expectations were never clear. (Student 6 review note 3)",Negative,0
+S06,The workload for Machine Learning was overwhelming and the coding projects did not match the syllabus. (Student 6 review note 4),Negative,0
+S06,The workload for Machine Learning was overwhelming and the coding projects did not match the syllabus. (Student 6 review note 5),Negative,0
+S06,The grading criteria in Linear Algebra were confusing and lacked proper documentation or guidance. (Student 6 review note 6),Negative,0
+S06,"Very disappointed with the lectures in Machine Learning, the expectations were never clear. (Student 6 review note 7)",Negative,0
+S06,"Very disappointed with the assignments in Machine Learning, the expectations were never clear. (Student 6 review note 8)",Negative,0
+S06,I struggled with Data Structures because the lectures felt rushed and poorly organized. (Student 6 review note 9),Negative,0
+S06,I struggled with Linear Algebra because the lab sessions felt rushed and poorly organized. (Student 6 review note 10),Negative,0
+S06,The lab sessions for Operating Systems covered the standard topics listed in the university curriculum. (Student 6 review note 1),Neutral,1
+S06,We completed the coding projects in Operating Systems according to the weekly schedule. (Student 6 review note 2),Neutral,1
+S06,Attendance and lab sessions for Machine Learning were recorded every week throughout the semester. (Student 6 review note 3),Neutral,1
+S06,We completed the coding projects in Data Structures according to the weekly schedule. (Student 6 review note 4),Neutral,1
+S06,The lab sessions for Machine Learning covered the standard topics listed in the university curriculum. (Student 6 review note 5),Neutral,1
+S06,We completed the coding projects in Linear Algebra according to the weekly schedule. (Student 6 review note 6),Neutral,1
+S06,Attendance and lectures for Linear Algebra were recorded every week throughout the semester. (Student 6 review note 7),Neutral,1
+S06,We completed the lectures in Operating Systems according to the weekly schedule. (Student 6 review note 8),Neutral,1
+S06,We completed the lab sessions in Linear Algebra according to the weekly schedule. (Student 6 review note 9),Neutral,1
+S06,Linear Algebra included regular lab sessions that followed the textbook chapters closely. (Student 6 review note 10),Neutral,1
+S07,"Great experience with Operating Systems, especially how well structured the course slides turned out to be. (Student 7 review note 1)",Positive,2
+S07,I really enjoyed the coding projects during Operating Systems because the explanations were thorough. (Student 7 review note 2),Positive,2
+S07,"Great experience with Machine Learning, especially how well structured the grading criteria turned out to be. (Student 7 review note 3)",Positive,2
+S07,Professor made Operating Systems engaging and the course slides improved my practical skills significantly. (Student 7 review note 4),Positive,2
+S07,I really enjoyed the grading criteria during Operating Systems because the explanations were thorough. (Student 7 review note 5),Positive,2
+S07,The coding projects in Algorithms were very clear and helpful for understanding core concepts. (Student 7 review note 6),Positive,2
+S07,I really enjoyed the grading criteria during Algorithms because the explanations were thorough. (Student 7 review note 7),Positive,2
+S07,Professor made Data Structures engaging and the course slides improved my practical skills significantly. (Student 7 review note 8),Positive,2
+S07,I really enjoyed the assignments during Machine Learning because the explanations were thorough. (Student 7 review note 9),Positive,2
+S07,"Great experience with Machine Learning, especially how well structured the coding projects turned out to be. (Student 7 review note 10)",Positive,2
+S07,I struggled with Operating Systems because the lectures felt rushed and poorly organized. (Student 7 review note 1),Negative,0
+S07,The workload for Linear Algebra was overwhelming and the grading criteria did not match the syllabus. (Student 7 review note 2),Negative,0
+S07,The workload for Data Structures was overwhelming and the lab sessions did not match the syllabus. (Student 7 review note 3),Negative,0
+S07,I struggled with Operating Systems because the lab sessions felt rushed and poorly organized. (Student 7 review note 4),Negative,0
+S07,The course slides in Operating Systems were confusing and lacked proper documentation or guidance. (Student 7 review note 5),Negative,0
+S07,The workload for Algorithms was overwhelming and the lectures did not match the syllabus. (Student 7 review note 6),Negative,0
+S07,"Very disappointed with the lab sessions in Operating Systems, the expectations were never clear. (Student 7 review note 7)",Negative,0
+S07,I struggled with Machine Learning because the lab sessions felt rushed and poorly organized. (Student 7 review note 8),Negative,0
+S07,"Very disappointed with the lab sessions in Operating Systems, the expectations were never clear. (Student 7 review note 9)",Negative,0
+S07,The lab sessions in Algorithms were confusing and lacked proper documentation or guidance. (Student 7 review note 10),Negative,0
+S07,Attendance and coding projects for Machine Learning were recorded every week throughout the semester. (Student 7 review note 1),Neutral,1
+S07,Attendance and assignments for Linear Algebra were recorded every week throughout the semester. (Student 7 review note 2),Neutral,1
+S07,The lab sessions for Linear Algebra covered the standard topics listed in the university curriculum. (Student 7 review note 3),Neutral,1
+S07,The lectures for Operating Systems covered the standard topics listed in the university curriculum. (Student 7 review note 4),Neutral,1
+S07,We completed the lab sessions in Machine Learning according to the weekly schedule. (Student 7 review note 5),Neutral,1
+S07,The grading criteria for Operating Systems covered the standard topics listed in the university curriculum. (Student 7 review note 6),Neutral,1
+S07,Operating Systems included regular assignments that followed the textbook chapters closely. (Student 7 review note 7),Neutral,1
+S07,Operating Systems included regular grading criteria that followed the textbook chapters closely. (Student 7 review note 8),Neutral,1
+S07,Algorithms included regular lab sessions that followed the textbook chapters closely. (Student 7 review note 9),Neutral,1
+S07,The lab sessions for Data Structures covered the standard topics listed in the university curriculum. (Student 7 review note 10),Neutral,1
+S08,The grading criteria in Machine Learning were very clear and helpful for understanding core concepts. (Student 8 review note 1),Positive,2
+S08,The coding projects in Data Structures were very clear and helpful for understanding core concepts. (Student 8 review note 2),Positive,2
+S08,The assignments in Machine Learning were very clear and helpful for understanding core concepts. (Student 8 review note 3),Positive,2
+S08,The course slides in Machine Learning were very clear and helpful for understanding core concepts. (Student 8 review note 4),Positive,2
+S08,I really enjoyed the assignments during Operating Systems because the explanations were thorough. (Student 8 review note 5),Positive,2
+S08,The course slides in Machine Learning were very clear and helpful for understanding core concepts. (Student 8 review note 6),Positive,2
+S08,"Great experience with Algorithms, especially how well structured the coding projects turned out to be. (Student 8 review note 7)",Positive,2
+S08,Professor made Linear Algebra engaging and the assignments improved my practical skills significantly. (Student 8 review note 8),Positive,2
+S08,The assignments in Algorithms were very clear and helpful for understanding core concepts. (Student 8 review note 9),Positive,2
+S08,The course slides in Data Structures were very clear and helpful for understanding core concepts. (Student 8 review note 10),Positive,2
+S08,"Very disappointed with the course slides in Operating Systems, the expectations were never clear. (Student 8 review note 1)",Negative,0
+S08,The workload for Machine Learning was overwhelming and the coding projects did not match the syllabus. (Student 8 review note 2),Negative,0
+S08,The course slides in Machine Learning were confusing and lacked proper documentation or guidance. (Student 8 review note 3),Negative,0
+S08,The coding projects in Algorithms were confusing and lacked proper documentation or guidance. (Student 8 review note 4),Negative,0
+S08,The course slides in Data Structures were confusing and lacked proper documentation or guidance. (Student 8 review note 5),Negative,0
+S08,"Very disappointed with the course slides in Operating Systems, the expectations were never clear. (Student 8 review note 6)",Negative,0
+S08,"Very disappointed with the lectures in Linear Algebra, the expectations were never clear. (Student 8 review note 7)",Negative,0
+S08,"Very disappointed with the lectures in Operating Systems, the expectations were never clear. (Student 8 review note 8)",Negative,0
+S08,The workload for Operating Systems was overwhelming and the lectures did not match the syllabus. (Student 8 review note 9),Negative,0
+S08,"Very disappointed with the coding projects in Operating Systems, the expectations were never clear. (Student 8 review note 10)",Negative,0
+S08,We completed the lab sessions in Machine Learning according to the weekly schedule. (Student 8 review note 1),Neutral,1
+S08,Linear Algebra included regular course slides that followed the textbook chapters closely. (Student 8 review note 2),Neutral,1
+S08,Attendance and lab sessions for Operating Systems were recorded every week throughout the semester. (Student 8 review note 3),Neutral,1
+S08,Machine Learning included regular grading criteria that followed the textbook chapters closely. (Student 8 review note 4),Neutral,1
+S08,The grading criteria for Operating Systems covered the standard topics listed in the university curriculum. (Student 8 review note 5),Neutral,1
+S08,We completed the lab sessions in Linear Algebra according to the weekly schedule. (Student 8 review note 6),Neutral,1
+S08,Attendance and grading criteria for Data Structures were recorded every week throughout the semester. (Student 8 review note 7),Neutral,1
+S08,Attendance and grading criteria for Machine Learning were recorded every week throughout the semester. (Student 8 review note 8),Neutral,1
+S08,Attendance and assignments for Algorithms were recorded every week throughout the semester. (Student 8 review note 9),Neutral,1
+S08,Algorithms included regular grading criteria that followed the textbook chapters closely. (Student 8 review note 10),Neutral,1
+S09,Professor made Data Structures engaging and the course slides improved my practical skills significantly. (Student 9 review note 1),Positive,2
+S09,I really enjoyed the lectures during Machine Learning because the explanations were thorough. (Student 9 review note 2),Positive,2
+S09,"Great experience with Linear Algebra, especially how well structured the lab sessions turned out to be. (Student 9 review note 3)",Positive,2
+S09,I really enjoyed the coding projects during Operating Systems because the explanations were thorough. (Student 9 review note 4),Positive,2
+S09,"Great experience with Data Structures, especially how well structured the lab sessions turned out to be. (Student 9 review note 5)",Positive,2
+S09,The grading criteria in Machine Learning were very clear and helpful for understanding core concepts. (Student 9 review note 6),Positive,2
+S09,"Great experience with Machine Learning, especially how well structured the coding projects turned out to be. (Student 9 review note 7)",Positive,2
+S09,Professor made Linear Algebra engaging and the coding projects improved my practical skills significantly. (Student 9 review note 8),Positive,2
+S09,Professor made Linear Algebra engaging and the lab sessions improved my practical skills significantly. (Student 9 review note 9),Positive,2
+S09,Professor made Linear Algebra engaging and the lab sessions improved my practical skills significantly. (Student 9 review note 10),Positive,2
+S09,"Very disappointed with the grading criteria in Operating Systems, the expectations were never clear. (Student 9 review note 1)",Negative,0
+S09,"Very disappointed with the grading criteria in Algorithms, the expectations were never clear. (Student 9 review note 2)",Negative,0
+S09,I struggled with Machine Learning because the lectures felt rushed and poorly organized. (Student 9 review note 3),Negative,0
+S09,"Very disappointed with the lectures in Linear Algebra, the expectations were never clear. (Student 9 review note 4)",Negative,0
+S09,I struggled with Machine Learning because the assignments felt rushed and poorly organized. (Student 9 review note 5),Negative,0
+S09,The workload for Linear Algebra was overwhelming and the grading criteria did not match the syllabus. (Student 9 review note 6),Negative,0
+S09,"Very disappointed with the lectures in Machine Learning, the expectations were never clear. (Student 9 review note 7)",Negative,0
+S09,"Very disappointed with the assignments in Algorithms, the expectations were never clear. (Student 9 review note 8)",Negative,0
+S09,I struggled with Data Structures because the grading criteria felt rushed and poorly organized. (Student 9 review note 9),Negative,0
+S09,I struggled with Data Structures because the grading criteria felt rushed and poorly organized. (Student 9 review note 10),Negative,0
+S09,The course slides for Algorithms covered the standard topics listed in the university curriculum. (Student 9 review note 1),Neutral,1
+S09,We completed the coding projects in Operating Systems according to the weekly schedule. (Student 9 review note 2),Neutral,1
+S09,The lectures for Linear Algebra covered the standard topics listed in the university curriculum. (Student 9 review note 3),Neutral,1
+S09,Operating Systems included regular lab sessions that followed the textbook chapters closely. (Student 9 review note 4),Neutral,1
+S09,Attendance and grading criteria for Machine Learning were recorded every week throughout the semester. (Student 9 review note 5),Neutral,1
+S09,The grading criteria for Operating Systems covered the standard topics listed in the university curriculum. (Student 9 review note 6),Neutral,1
+S09,The lectures for Operating Systems covered the standard topics listed in the university curriculum. (Student 9 review note 7),Neutral,1
+S09,Attendance and lectures for Linear Algebra were recorded every week throughout the semester. (Student 9 review note 8),Neutral,1
+S09,The assignments for Machine Learning covered the standard topics listed in the university curriculum. (Student 9 review note 9),Neutral,1
+S09,Machine Learning included regular lectures that followed the textbook chapters closely. (Student 9 review note 10),Neutral,1
+S10,The course slides in Operating Systems were very clear and helpful for understanding core concepts. (Student 10 review note 1),Positive,2
+S10,I really enjoyed the course slides during Operating Systems because the explanations were thorough. (Student 10 review note 2),Positive,2
+S10,"Great experience with Algorithms, especially how well structured the lab sessions turned out to be. (Student 10 review note 3)",Positive,2
+S10,"Great experience with Linear Algebra, especially how well structured the grading criteria turned out to be. (Student 10 review note 4)",Positive,2
+S10,The course slides in Data Structures were very clear and helpful for understanding core concepts. (Student 10 review note 5),Positive,2
+S10,I really enjoyed the coding projects during Machine Learning because the explanations were thorough. (Student 10 review note 6),Positive,2
+S10,Professor made Data Structures engaging and the coding projects improved my practical skills significantly. (Student 10 review note 7),Positive,2
+S10,I really enjoyed the assignments during Machine Learning because the explanations were thorough. (Student 10 review note 8),Positive,2
+S10,The assignments in Data Structures were very clear and helpful for understanding core concepts. (Student 10 review note 9),Positive,2
+S10,"Great experience with Linear Algebra, especially how well structured the lab sessions turned out to be. (Student 10 review note 10)",Positive,2
+S10,The workload for Data Structures was overwhelming and the grading criteria did not match the syllabus. (Student 10 review note 1),Negative,0
+S10,I struggled with Algorithms because the grading criteria felt rushed and poorly organized. (Student 10 review note 2),Negative,0
+S10,The workload for Machine Learning was overwhelming and the lectures did not match the syllabus. (Student 10 review note 3),Negative,0
+S10,"Very disappointed with the coding projects in Linear Algebra, the expectations were never clear. (Student 10 review note 4)",Negative,0
+S10,I struggled with Data Structures because the lab sessions felt rushed and poorly organized. (Student 10 review note 5),Negative,0
+S10,I struggled with Machine Learning because the coding projects felt rushed and poorly organized. (Student 10 review note 6),Negative,0
+S10,"Very disappointed with the assignments in Data Structures, the expectations were never clear. (Student 10 review note 7)",Negative,0
+S10,The assignments in Algorithms were confusing and lacked proper documentation or guidance. (Student 10 review note 8),Negative,0
+S10,"Very disappointed with the lab sessions in Data Structures, the expectations were never clear. (Student 10 review note 9)",Negative,0
+S10,The workload for Algorithms was overwhelming and the coding projects did not match the syllabus. (Student 10 review note 10),Negative,0
+S10,Attendance and grading criteria for Linear Algebra were recorded every week throughout the semester. (Student 10 review note 1),Neutral,1
+S10,Attendance and lab sessions for Data Structures were recorded every week throughout the semester. (Student 10 review note 2),Neutral,1
+S10,The lab sessions for Algorithms covered the standard topics listed in the university curriculum. (Student 10 review note 3),Neutral,1
+S10,Data Structures included regular lectures that followed the textbook chapters closely. (Student 10 review note 4),Neutral,1
+S10,We completed the coding projects in Linear Algebra according to the weekly schedule. (Student 10 review note 5),Neutral,1
+S10,The coding projects for Algorithms covered the standard topics listed in the university curriculum. (Student 10 review note 6),Neutral,1
+S10,The assignments for Operating Systems covered the standard topics listed in the university curriculum. (Student 10 review note 7),Neutral,1
+S10,Attendance and grading criteria for Machine Learning were recorded every week throughout the semester. (Student 10 review note 8),Neutral,1
+S10,Attendance and coding projects for Operating Systems were recorded every week throughout the semester. (Student 10 review note 9),Neutral,1
+S10,The lab sessions for Algorithms covered the standard topics listed in the university curriculum. (Student 10 review note 10),Neutral,1
+S11,"Great experience with Algorithms, especially how well structured the grading criteria turned out to be. (Student 11 review note 1)",Positive,2
+S11,The assignments in Algorithms were very clear and helpful for understanding core concepts. (Student 11 review note 2),Positive,2
+S11,"Great experience with Operating Systems, especially how well structured the coding projects turned out to be. (Student 11 review note 3)",Positive,2
+S11,Professor made Operating Systems engaging and the coding projects improved my practical skills significantly. (Student 11 review note 4),Positive,2
+S11,The lab sessions in Data Structures were very clear and helpful for understanding core concepts. (Student 11 review note 5),Positive,2
+S11,Professor made Algorithms engaging and the grading criteria improved my practical skills significantly. (Student 11 review note 6),Positive,2
+S11,The lab sessions in Linear Algebra were very clear and helpful for understanding core concepts. (Student 11 review note 7),Positive,2
+S11,The coding projects in Linear Algebra were very clear and helpful for understanding core concepts. (Student 11 review note 8),Positive,2
+S11,"Great experience with Data Structures, especially how well structured the lab sessions turned out to be. (Student 11 review note 9)",Positive,2
+S11,I really enjoyed the course slides during Algorithms because the explanations were thorough. (Student 11 review note 10),Positive,2
+S11,The workload for Operating Systems was overwhelming and the coding projects did not match the syllabus. (Student 11 review note 1),Negative,0
+S11,The assignments in Algorithms were confusing and lacked proper documentation or guidance. (Student 11 review note 2),Negative,0
+S11,I struggled with Operating Systems because the grading criteria felt rushed and poorly organized. (Student 11 review note 3),Negative,0
+S11,The workload for Data Structures was overwhelming and the lectures did not match the syllabus. (Student 11 review note 4),Negative,0
+S11,I struggled with Machine Learning because the coding projects felt rushed and poorly organized. (Student 11 review note 5),Negative,0
+S11,"Very disappointed with the course slides in Data Structures, the expectations were never clear. (Student 11 review note 6)",Negative,0
+S11,The workload for Machine Learning was overwhelming and the lectures did not match the syllabus. (Student 11 review note 7),Negative,0
+S11,The lab sessions in Data Structures were confusing and lacked proper documentation or guidance. (Student 11 review note 8),Negative,0
+S11,I struggled with Algorithms because the lab sessions felt rushed and poorly organized. (Student 11 review note 9),Negative,0
+S11,"Very disappointed with the lab sessions in Operating Systems, the expectations were never clear. (Student 11 review note 10)",Negative,0
+S11,Attendance and assignments for Operating Systems were recorded every week throughout the semester. (Student 11 review note 1),Neutral,1
+S11,We completed the lab sessions in Machine Learning according to the weekly schedule. (Student 11 review note 2),Neutral,1
+S11,We completed the lectures in Algorithms according to the weekly schedule. (Student 11 review note 3),Neutral,1
+S11,Attendance and grading criteria for Linear Algebra were recorded every week throughout the semester. (Student 11 review note 4),Neutral,1
+S11,Algorithms included regular lectures that followed the textbook chapters closely. (Student 11 review note 5),Neutral,1
+S11,Linear Algebra included regular course slides that followed the textbook chapters closely. (Student 11 review note 6),Neutral,1
+S11,Attendance and assignments for Operating Systems were recorded every week throughout the semester. (Student 11 review note 7),Neutral,1
+S11,Attendance and grading criteria for Algorithms were recorded every week throughout the semester. (Student 11 review note 8),Neutral,1
+S11,Attendance and lab sessions for Algorithms were recorded every week throughout the semester. (Student 11 review note 9),Neutral,1
+S11,We completed the coding projects in Machine Learning according to the weekly schedule. (Student 11 review note 10),Neutral,1
+S12,"Great experience with Operating Systems, especially how well structured the assignments turned out to be. (Student 12 review note 1)",Positive,2
+S12,The grading criteria in Operating Systems were very clear and helpful for understanding core concepts. (Student 12 review note 2),Positive,2
+S12,"Great experience with Machine Learning, especially how well structured the lab sessions turned out to be. (Student 12 review note 3)",Positive,2
+S12,"Great experience with Machine Learning, especially how well structured the lectures turned out to be. (Student 12 review note 4)",Positive,2
+S12,Professor made Operating Systems engaging and the lectures improved my practical skills significantly. (Student 12 review note 5),Positive,2
+S12,The course slides in Operating Systems were very clear and helpful for understanding core concepts. (Student 12 review note 6),Positive,2
+S12,The coding projects in Machine Learning were very clear and helpful for understanding core concepts. (Student 12 review note 7),Positive,2
+S12,"Great experience with Machine Learning, especially how well structured the coding projects turned out to be. (Student 12 review note 8)",Positive,2
+S12,The lab sessions in Algorithms were very clear and helpful for understanding core concepts. (Student 12 review note 9),Positive,2
+S12,Professor made Operating Systems engaging and the course slides improved my practical skills significantly. (Student 12 review note 10),Positive,2
+S12,The grading criteria in Linear Algebra were confusing and lacked proper documentation or guidance. (Student 12 review note 1),Negative,0
+S12,The workload for Operating Systems was overwhelming and the grading criteria did not match the syllabus. (Student 12 review note 2),Negative,0
+S12,The course slides in Data Structures were confusing and lacked proper documentation or guidance. (Student 12 review note 3),Negative,0
+S12,I struggled with Algorithms because the coding projects felt rushed and poorly organized. (Student 12 review note 4),Negative,0
+S12,I struggled with Data Structures because the coding projects felt rushed and poorly organized. (Student 12 review note 5),Negative,0
+S12,The workload for Data Structures was overwhelming and the lectures did not match the syllabus. (Student 12 review note 6),Negative,0
+S12,The workload for Algorithms was overwhelming and the assignments did not match the syllabus. (Student 12 review note 7),Negative,0
+S12,The lectures in Algorithms were confusing and lacked proper documentation or guidance. (Student 12 review note 8),Negative,0
+S12,The grading criteria in Algorithms were confusing and lacked proper documentation or guidance. (Student 12 review note 9),Negative,0
+S12,"Very disappointed with the lab sessions in Machine Learning, the expectations were never clear. (Student 12 review note 10)",Negative,0
+S12,We completed the course slides in Operating Systems according to the weekly schedule. (Student 12 review note 1),Neutral,1
+S12,We completed the assignments in Machine Learning according to the weekly schedule. (Student 12 review note 2),Neutral,1
+S12,The course slides for Operating Systems covered the standard topics listed in the university curriculum. (Student 12 review note 3),Neutral,1
+S12,We completed the lab sessions in Linear Algebra according to the weekly schedule. (Student 12 review note 4),Neutral,1
+S12,We completed the assignments in Operating Systems according to the weekly schedule. (Student 12 review note 5),Neutral,1
+S12,Algorithms included regular lab sessions that followed the textbook chapters closely. (Student 12 review note 6),Neutral,1
+S12,The lab sessions for Algorithms covered the standard topics listed in the university curriculum. (Student 12 review note 7),Neutral,1
+S12,We completed the lectures in Operating Systems according to the weekly schedule. (Student 12 review note 8),Neutral,1
+S12,Algorithms included regular course slides that followed the textbook chapters closely. (Student 12 review note 9),Neutral,1
+S12,Attendance and coding projects for Algorithms were recorded every week throughout the semester. (Student 12 review note 10),Neutral,1
+S13,"Great experience with Machine Learning, especially how well structured the grading criteria turned out to be. (Student 13 review note 1)",Positive,2
+S13,"Great experience with Data Structures, especially how well structured the lab sessions turned out to be. (Student 13 review note 2)",Positive,2
+S13,I really enjoyed the lab sessions during Linear Algebra because the explanations were thorough. (Student 13 review note 3),Positive,2
+S13,Professor made Algorithms engaging and the course slides improved my practical skills significantly. (Student 13 review note 4),Positive,2
+S13,Professor made Operating Systems engaging and the lectures improved my practical skills significantly. (Student 13 review note 5),Positive,2
+S13,Professor made Linear Algebra engaging and the lectures improved my practical skills significantly. (Student 13 review note 6),Positive,2
+S13,The course slides in Operating Systems were very clear and helpful for understanding core concepts. (Student 13 review note 7),Positive,2
+S13,Professor made Linear Algebra engaging and the assignments improved my practical skills significantly. (Student 13 review note 8),Positive,2
+S13,Professor made Machine Learning engaging and the assignments improved my practical skills significantly. (Student 13 review note 9),Positive,2
+S13,Professor made Machine Learning engaging and the coding projects improved my practical skills significantly. (Student 13 review note 10),Positive,2
+S13,The coding projects in Data Structures were confusing and lacked proper documentation or guidance. (Student 13 review note 1),Negative,0
+S13,"Very disappointed with the lab sessions in Data Structures, the expectations were never clear. (Student 13 review note 2)",Negative,0
+S13,"Very disappointed with the coding projects in Machine Learning, the expectations were never clear. (Student 13 review note 3)",Negative,0
+S13,The grading criteria in Algorithms were confusing and lacked proper documentation or guidance. (Student 13 review note 4),Negative,0
+S13,The workload for Machine Learning was overwhelming and the assignments did not match the syllabus. (Student 13 review note 5),Negative,0
+S13,I struggled with Algorithms because the course slides felt rushed and poorly organized. (Student 13 review note 6),Negative,0
+S13,"Very disappointed with the assignments in Algorithms, the expectations were never clear. (Student 13 review note 7)",Negative,0
+S13,The workload for Algorithms was overwhelming and the grading criteria did not match the syllabus. (Student 13 review note 8),Negative,0
+S13,The lab sessions in Data Structures were confusing and lacked proper documentation or guidance. (Student 13 review note 9),Negative,0
+S13,I struggled with Operating Systems because the assignments felt rushed and poorly organized. (Student 13 review note 10),Negative,0
+S13,Operating Systems included regular lectures that followed the textbook chapters closely. (Student 13 review note 1),Neutral,1
+S13,The grading criteria for Linear Algebra covered the standard topics listed in the university curriculum. (Student 13 review note 2),Neutral,1
+S13,The lab sessions for Algorithms covered the standard topics listed in the university curriculum. (Student 13 review note 3),Neutral,1
+S13,Operating Systems included regular course slides that followed the textbook chapters closely. (Student 13 review note 4),Neutral,1
+S13,Machine Learning included regular lectures that followed the textbook chapters closely. (Student 13 review note 5),Neutral,1
+S13,Attendance and lectures for Linear Algebra were recorded every week throughout the semester. (Student 13 review note 6),Neutral,1
+S13,Machine Learning included regular course slides that followed the textbook chapters closely. (Student 13 review note 7),Neutral,1
+S13,The coding projects for Operating Systems covered the standard topics listed in the university curriculum. (Student 13 review note 8),Neutral,1
+S13,Operating Systems included regular coding projects that followed the textbook chapters closely. (Student 13 review note 9),Neutral,1
+S13,The assignments for Data Structures covered the standard topics listed in the university curriculum. (Student 13 review note 10),Neutral,1
+S14,The grading criteria in Operating Systems were very clear and helpful for understanding core concepts. (Student 14 review note 1),Positive,2
+S14,The lectures in Machine Learning were very clear and helpful for understanding core concepts. (Student 14 review note 2),Positive,2
+S14,I really enjoyed the lab sessions during Operating Systems because the explanations were thorough. (Student 14 review note 3),Positive,2
+S14,Professor made Linear Algebra engaging and the coding projects improved my practical skills significantly. (Student 14 review note 4),Positive,2
+S14,"Great experience with Machine Learning, especially how well structured the course slides turned out to be. (Student 14 review note 5)",Positive,2
+S14,"Great experience with Data Structures, especially how well structured the coding projects turned out to be. (Student 14 review note 6)",Positive,2
+S14,"Great experience with Operating Systems, especially how well structured the course slides turned out to be. (Student 14 review note 7)",Positive,2
+S14,Professor made Algorithms engaging and the lectures improved my practical skills significantly. (Student 14 review note 8),Positive,2
+S14,I really enjoyed the lab sessions during Operating Systems because the explanations were thorough. (Student 14 review note 9),Positive,2
+S14,I really enjoyed the grading criteria during Data Structures because the explanations were thorough. (Student 14 review note 10),Positive,2
+S14,"Very disappointed with the course slides in Algorithms, the expectations were never clear. (Student 14 review note 1)",Negative,0
+S14,The lab sessions in Algorithms were confusing and lacked proper documentation or guidance. (Student 14 review note 2),Negative,0
+S14,I struggled with Operating Systems because the lectures felt rushed and poorly organized. (Student 14 review note 3),Negative,0
+S14,The coding projects in Machine Learning were confusing and lacked proper documentation or guidance. (Student 14 review note 4),Negative,0
+S14,The lectures in Algorithms were confusing and lacked proper documentation or guidance. (Student 14 review note 5),Negative,0
+S14,I struggled with Linear Algebra because the assignments felt rushed and poorly organized. (Student 14 review note 6),Negative,0
+S14,I struggled with Linear Algebra because the lectures felt rushed and poorly organized. (Student 14 review note 7),Negative,0
+S14,I struggled with Machine Learning because the course slides felt rushed and poorly organized. (Student 14 review note 8),Negative,0
+S14,I struggled with Machine Learning because the grading criteria felt rushed and poorly organized. (Student 14 review note 9),Negative,0
+S14,The grading criteria in Machine Learning were confusing and lacked proper documentation or guidance. (Student 14 review note 10),Negative,0
+S14,We completed the course slides in Algorithms according to the weekly schedule. (Student 14 review note 1),Neutral,1
+S14,We completed the lectures in Data Structures according to the weekly schedule. (Student 14 review note 2),Neutral,1
+S14,We completed the lectures in Algorithms according to the weekly schedule. (Student 14 review note 3),Neutral,1
+S14,We completed the course slides in Algorithms according to the weekly schedule. (Student 14 review note 4),Neutral,1
+S14,The assignments for Algorithms covered the standard topics listed in the university curriculum. (Student 14 review note 5),Neutral,1
+S14,The assignments for Operating Systems covered the standard topics listed in the university curriculum. (Student 14 review note 6),Neutral,1
+S14,The coding projects for Data Structures covered the standard topics listed in the university curriculum. (Student 14 review note 7),Neutral,1
+S14,Attendance and lab sessions for Algorithms were recorded every week throughout the semester. (Student 14 review note 8),Neutral,1
+S14,The lab sessions for Linear Algebra covered the standard topics listed in the university curriculum. (Student 14 review note 9),Neutral,1
+S14,We completed the course slides in Data Structures according to the weekly schedule. (Student 14 review note 10),Neutral,1
+S15,Professor made Data Structures engaging and the lab sessions improved my practical skills significantly. (Student 15 review note 1),Positive,2
+S15,The lab sessions in Operating Systems were very clear and helpful for understanding core concepts. (Student 15 review note 2),Positive,2
+S15,"Great experience with Data Structures, especially how well structured the coding projects turned out to be. (Student 15 review note 3)",Positive,2
+S15,"Great experience with Operating Systems, especially how well structured the coding projects turned out to be. (Student 15 review note 4)",Positive,2
+S15,The lectures in Algorithms were very clear and helpful for understanding core concepts. (Student 15 review note 5),Positive,2
+S15,I really enjoyed the lectures during Machine Learning because the explanations were thorough. (Student 15 review note 6),Positive,2
+S15,Professor made Linear Algebra engaging and the course slides improved my practical skills significantly. (Student 15 review note 7),Positive,2
+S15,Professor made Linear Algebra engaging and the lab sessions improved my practical skills significantly. (Student 15 review note 8),Positive,2
+S15,Professor made Linear Algebra engaging and the lab sessions improved my practical skills significantly. (Student 15 review note 9),Positive,2
+S15,"Great experience with Data Structures, especially how well structured the lectures turned out to be. (Student 15 review note 10)",Positive,2
+S15,I struggled with Operating Systems because the lab sessions felt rushed and poorly organized. (Student 15 review note 1),Negative,0
+S15,I struggled with Algorithms because the lab sessions felt rushed and poorly organized. (Student 15 review note 2),Negative,0
+S15,The workload for Operating Systems was overwhelming and the lab sessions did not match the syllabus. (Student 15 review note 3),Negative,0
+S15,The grading criteria in Operating Systems were confusing and lacked proper documentation or guidance. (Student 15 review note 4),Negative,0
+S15,"Very disappointed with the coding projects in Algorithms, the expectations were never clear. (Student 15 review note 5)",Negative,0
+S15,"Very disappointed with the assignments in Operating Systems, the expectations were never clear. (Student 15 review note 6)",Negative,0
+S15,The lectures in Data Structures were confusing and lacked proper documentation or guidance. (Student 15 review note 7),Negative,0
+S15,The lab sessions in Data Structures were confusing and lacked proper documentation or guidance. (Student 15 review note 8),Negative,0
+S15,"Very disappointed with the assignments in Linear Algebra, the expectations were never clear. (Student 15 review note 9)",Negative,0
+S15,The course slides in Linear Algebra were confusing and lacked proper documentation or guidance. (Student 15 review note 10),Negative,0
+S15,Data Structures included regular coding projects that followed the textbook chapters closely. (Student 15 review note 1),Neutral,1
+S15,Attendance and grading criteria for Operating Systems were recorded every week throughout the semester. (Student 15 review note 2),Neutral,1
+S15,The grading criteria for Linear Algebra covered the standard topics listed in the university curriculum. (Student 15 review note 3),Neutral,1
+S15,Data Structures included regular grading criteria that followed the textbook chapters closely. (Student 15 review note 4),Neutral,1
+S15,We completed the assignments in Operating Systems according to the weekly schedule. (Student 15 review note 5),Neutral,1
+S15,We completed the lectures in Algorithms according to the weekly schedule. (Student 15 review note 6),Neutral,1
+S15,Algorithms included regular lectures that followed the textbook chapters closely. (Student 15 review note 7),Neutral,1
+S15,We completed the lab sessions in Linear Algebra according to the weekly schedule. (Student 15 review note 8),Neutral,1
+S15,The course slides for Algorithms covered the standard topics listed in the university curriculum. (Student 15 review note 9),Neutral,1
+S15,The assignments for Algorithms covered the standard topics listed in the university curriculum. (Student 15 review note 10),Neutral,1
+S16,Professor made Algorithms engaging and the grading criteria improved my practical skills significantly. (Student 16 review note 1),Positive,2
+S16,The assignments in Machine Learning were very clear and helpful for understanding core concepts. (Student 16 review note 2),Positive,2
+S16,"Great experience with Machine Learning, especially how well structured the lectures turned out to be. (Student 16 review note 3)",Positive,2
+S16,The lectures in Linear Algebra were very clear and helpful for understanding core concepts. (Student 16 review note 4),Positive,2
+S16,I really enjoyed the lab sessions during Operating Systems because the explanations were thorough. (Student 16 review note 5),Positive,2
+S16,"Great experience with Machine Learning, especially how well structured the grading criteria turned out to be. (Student 16 review note 6)",Positive,2
+S16,Professor made Algorithms engaging and the grading criteria improved my practical skills significantly. (Student 16 review note 7),Positive,2
+S16,The lectures in Machine Learning were very clear and helpful for understanding core concepts. (Student 16 review note 8),Positive,2
+S16,I really enjoyed the course slides during Data Structures because the explanations were thorough. (Student 16 review note 9),Positive,2
+S16,The grading criteria in Operating Systems were very clear and helpful for understanding core concepts. (Student 16 review note 10),Positive,2
+S16,The workload for Linear Algebra was overwhelming and the lab sessions did not match the syllabus. (Student 16 review note 1),Negative,0
+S16,The workload for Algorithms was overwhelming and the lab sessions did not match the syllabus. (Student 16 review note 2),Negative,0
+S16,I struggled with Data Structures because the course slides felt rushed and poorly organized. (Student 16 review note 3),Negative,0
+S16,"Very disappointed with the lab sessions in Data Structures, the expectations were never clear. (Student 16 review note 4)",Negative,0
+S16,"Very disappointed with the coding projects in Linear Algebra, the expectations were never clear. (Student 16 review note 5)",Negative,0
+S16,The workload for Algorithms was overwhelming and the course slides did not match the syllabus. (Student 16 review note 6),Negative,0
+S16,The assignments in Operating Systems were confusing and lacked proper documentation or guidance. (Student 16 review note 7),Negative,0
+S16,The lectures in Machine Learning were confusing and lacked proper documentation or guidance. (Student 16 review note 8),Negative,0
+S16,"Very disappointed with the assignments in Machine Learning, the expectations were never clear. (Student 16 review note 9)",Negative,0
+S16,"Very disappointed with the grading criteria in Algorithms, the expectations were never clear. (Student 16 review note 10)",Negative,0
+S16,The lectures for Operating Systems covered the standard topics listed in the university curriculum. (Student 16 review note 1),Neutral,1
+S16,Attendance and assignments for Machine Learning were recorded every week throughout the semester. (Student 16 review note 2),Neutral,1
+S16,Attendance and course slides for Machine Learning were recorded every week throughout the semester. (Student 16 review note 3),Neutral,1
+S16,Operating Systems included regular lectures that followed the textbook chapters closely. (Student 16 review note 4),Neutral,1
+S16,The lab sessions for Data Structures covered the standard topics listed in the university curriculum. (Student 16 review note 5),Neutral,1
+S16,Attendance and lectures for Algorithms were recorded every week throughout the semester. (Student 16 review note 6),Neutral,1
+S16,Attendance and course slides for Operating Systems were recorded every week throughout the semester. (Student 16 review note 7),Neutral,1
+S16,Attendance and grading criteria for Data Structures were recorded every week throughout the semester. (Student 16 review note 8),Neutral,1
+S16,Attendance and lectures for Algorithms were recorded every week throughout the semester. (Student 16 review note 9),Neutral,1
+S16,We completed the course slides in Operating Systems according to the weekly schedule. (Student 16 review note 10),Neutral,1
+S17,Professor made Operating Systems engaging and the lectures improved my practical skills significantly. (Student 17 review note 1),Positive,2
+S17,The assignments in Operating Systems were very clear and helpful for understanding core concepts. (Student 17 review note 2),Positive,2
+S17,"Great experience with Data Structures, especially how well structured the course slides turned out to be. (Student 17 review note 3)",Positive,2
+S17,"Great experience with Algorithms, especially how well structured the grading criteria turned out to be. (Student 17 review note 4)",Positive,2
+S17,I really enjoyed the grading criteria during Machine Learning because the explanations were thorough. (Student 17 review note 5),Positive,2
+S17,The course slides in Data Structures were very clear and helpful for understanding core concepts. (Student 17 review note 6),Positive,2
+S17,I really enjoyed the grading criteria during Algorithms because the explanations were thorough. (Student 17 review note 7),Positive,2
+S17,I really enjoyed the assignments during Data Structures because the explanations were thorough. (Student 17 review note 8),Positive,2
+S17,I really enjoyed the grading criteria during Machine Learning because the explanations were thorough. (Student 17 review note 9),Positive,2
+S17,I really enjoyed the course slides during Machine Learning because the explanations were thorough. (Student 17 review note 10),Positive,2
+S17,The assignments in Operating Systems were confusing and lacked proper documentation or guidance. (Student 17 review note 1),Negative,0
+S17,The workload for Linear Algebra was overwhelming and the course slides did not match the syllabus. (Student 17 review note 2),Negative,0
+S17,The workload for Linear Algebra was overwhelming and the coding projects did not match the syllabus. (Student 17 review note 3),Negative,0
+S17,"Very disappointed with the coding projects in Algorithms, the expectations were never clear. (Student 17 review note 4)",Negative,0
+S17,I struggled with Data Structures because the lab sessions felt rushed and poorly organized. (Student 17 review note 5),Negative,0
+S17,The workload for Algorithms was overwhelming and the lab sessions did not match the syllabus. (Student 17 review note 6),Negative,0
+S17,"Very disappointed with the course slides in Data Structures, the expectations were never clear. (Student 17 review note 7)",Negative,0
+S17,"Very disappointed with the course slides in Data Structures, the expectations were never clear. (Student 17 review note 8)",Negative,0
+S17,"Very disappointed with the lab sessions in Operating Systems, the expectations were never clear. (Student 17 review note 9)",Negative,0
+S17,The lectures in Algorithms were confusing and lacked proper documentation or guidance. (Student 17 review note 10),Negative,0
+S17,Data Structures included regular lectures that followed the textbook chapters closely. (Student 17 review note 1),Neutral,1
+S17,Attendance and lab sessions for Linear Algebra were recorded every week throughout the semester. (Student 17 review note 2),Neutral,1
+S17,The lab sessions for Linear Algebra covered the standard topics listed in the university curriculum. (Student 17 review note 3),Neutral,1
+S17,We completed the grading criteria in Linear Algebra according to the weekly schedule. (Student 17 review note 4),Neutral,1
+S17,Attendance and course slides for Machine Learning were recorded every week throughout the semester. (Student 17 review note 5),Neutral,1
+S17,The lab sessions for Data Structures covered the standard topics listed in the university curriculum. (Student 17 review note 6),Neutral,1
+S17,Data Structures included regular coding projects that followed the textbook chapters closely. (Student 17 review note 7),Neutral,1
+S17,We completed the lectures in Machine Learning according to the weekly schedule. (Student 17 review note 8),Neutral,1
+S17,Attendance and lab sessions for Linear Algebra were recorded every week throughout the semester. (Student 17 review note 9),Neutral,1
+S17,We completed the grading criteria in Algorithms according to the weekly schedule. (Student 17 review note 10),Neutral,1
+S18,Professor made Operating Systems engaging and the lab sessions improved my practical skills significantly. (Student 18 review note 1),Positive,2
+S18,Professor made Linear Algebra engaging and the coding projects improved my practical skills significantly. (Student 18 review note 2),Positive,2
+S18,The coding projects in Algorithms were very clear and helpful for understanding core concepts. (Student 18 review note 3),Positive,2
+S18,The grading criteria in Data Structures were very clear and helpful for understanding core concepts. (Student 18 review note 4),Positive,2
+S18,"Great experience with Algorithms, especially how well structured the grading criteria turned out to be. (Student 18 review note 5)",Positive,2
+S18,I really enjoyed the grading criteria during Data Structures because the explanations were thorough. (Student 18 review note 6),Positive,2
+S18,I really enjoyed the grading criteria during Algorithms because the explanations were thorough. (Student 18 review note 7),Positive,2
+S18,"Great experience with Linear Algebra, especially how well structured the assignments turned out to be. (Student 18 review note 8)",Positive,2
+S18,The grading criteria in Linear Algebra were very clear and helpful for understanding core concepts. (Student 18 review note 9),Positive,2
+S18,"Great experience with Algorithms, especially how well structured the coding projects turned out to be. (Student 18 review note 10)",Positive,2
+S18,I struggled with Linear Algebra because the coding projects felt rushed and poorly organized. (Student 18 review note 1),Negative,0
+S18,The coding projects in Operating Systems were confusing and lacked proper documentation or guidance. (Student 18 review note 2),Negative,0
+S18,"Very disappointed with the lectures in Algorithms, the expectations were never clear. (Student 18 review note 3)",Negative,0
+S18,"Very disappointed with the assignments in Machine Learning, the expectations were never clear. (Student 18 review note 4)",Negative,0
+S18,"Very disappointed with the lab sessions in Machine Learning, the expectations were never clear. (Student 18 review note 5)",Negative,0
+S18,I struggled with Machine Learning because the assignments felt rushed and poorly organized. (Student 18 review note 6),Negative,0
+S18,The grading criteria in Data Structures were confusing and lacked proper documentation or guidance. (Student 18 review note 7),Negative,0
+S18,The coding projects in Algorithms were confusing and lacked proper documentation or guidance. (Student 18 review note 8),Negative,0
+S18,I struggled with Operating Systems because the course slides felt rushed and poorly organized. (Student 18 review note 9),Negative,0
+S18,I struggled with Machine Learning because the assignments felt rushed and poorly organized. (Student 18 review note 10),Negative,0
+S18,We completed the coding projects in Operating Systems according to the weekly schedule. (Student 18 review note 1),Neutral,1
+S18,The lab sessions for Algorithms covered the standard topics listed in the university curriculum. (Student 18 review note 2),Neutral,1
+S18,We completed the lab sessions in Linear Algebra according to the weekly schedule. (Student 18 review note 3),Neutral,1
+S18,Operating Systems included regular coding projects that followed the textbook chapters closely. (Student 18 review note 4),Neutral,1
+S18,We completed the course slides in Machine Learning according to the weekly schedule. (Student 18 review note 5),Neutral,1
+S18,Machine Learning included regular lab sessions that followed the textbook chapters closely. (Student 18 review note 6),Neutral,1
+S18,Linear Algebra included regular coding projects that followed the textbook chapters closely. (Student 18 review note 7),Neutral,1
+S18,Attendance and lab sessions for Algorithms were recorded every week throughout the semester. (Student 18 review note 8),Neutral,1
+S18,Attendance and course slides for Linear Algebra were recorded every week throughout the semester. (Student 18 review note 9),Neutral,1
+S18,Attendance and assignments for Machine Learning were recorded every week throughout the semester. (Student 18 review note 10),Neutral,1
+S19,I really enjoyed the grading criteria during Data Structures because the explanations were thorough. (Student 19 review note 1),Positive,2
+S19,"Great experience with Linear Algebra, especially how well structured the grading criteria turned out to be. (Student 19 review note 2)",Positive,2
+S19,The coding projects in Linear Algebra were very clear and helpful for understanding core concepts. (Student 19 review note 3),Positive,2
+S19,The grading criteria in Data Structures were very clear and helpful for understanding core concepts. (Student 19 review note 4),Positive,2
+S19,I really enjoyed the grading criteria during Operating Systems because the explanations were thorough. (Student 19 review note 5),Positive,2
+S19,I really enjoyed the lab sessions during Data Structures because the explanations were thorough. (Student 19 review note 6),Positive,2
+S19,I really enjoyed the lab sessions during Algorithms because the explanations were thorough. (Student 19 review note 7),Positive,2
+S19,The lab sessions in Data Structures were very clear and helpful for understanding core concepts. (Student 19 review note 8),Positive,2
+S19,"Great experience with Algorithms, especially how well structured the course slides turned out to be. (Student 19 review note 9)",Positive,2
+S19,I really enjoyed the lab sessions during Data Structures because the explanations were thorough. (Student 19 review note 10),Positive,2
+S19,"Very disappointed with the assignments in Data Structures, the expectations were never clear. (Student 19 review note 1)",Negative,0
+S19,"Very disappointed with the lectures in Algorithms, the expectations were never clear. (Student 19 review note 2)",Negative,0
+S19,I struggled with Data Structures because the assignments felt rushed and poorly organized. (Student 19 review note 3),Negative,0
+S19,"Very disappointed with the lab sessions in Machine Learning, the expectations were never clear. (Student 19 review note 4)",Negative,0
+S19,The workload for Linear Algebra was overwhelming and the lab sessions did not match the syllabus. (Student 19 review note 5),Negative,0
+S19,The lectures in Data Structures were confusing and lacked proper documentation or guidance. (Student 19 review note 6),Negative,0
+S19,"Very disappointed with the assignments in Machine Learning, the expectations were never clear. (Student 19 review note 7)",Negative,0
+S19,The workload for Algorithms was overwhelming and the lectures did not match the syllabus. (Student 19 review note 8),Negative,0
+S19,I struggled with Data Structures because the grading criteria felt rushed and poorly organized. (Student 19 review note 9),Negative,0
+S19,The assignments in Operating Systems were confusing and lacked proper documentation or guidance. (Student 19 review note 10),Negative,0
+S19,Attendance and lectures for Data Structures were recorded every week throughout the semester. (Student 19 review note 1),Neutral,1
+S19,Attendance and course slides for Linear Algebra were recorded every week throughout the semester. (Student 19 review note 2),Neutral,1
+S19,The coding projects for Linear Algebra covered the standard topics listed in the university curriculum. (Student 19 review note 3),Neutral,1
+S19,We completed the coding projects in Machine Learning according to the weekly schedule. (Student 19 review note 4),Neutral,1
+S19,Data Structures included regular lab sessions that followed the textbook chapters closely. (Student 19 review note 5),Neutral,1
+S19,Linear Algebra included regular assignments that followed the textbook chapters closely. (Student 19 review note 6),Neutral,1
+S19,Attendance and assignments for Data Structures were recorded every week throughout the semester. (Student 19 review note 7),Neutral,1
+S19,Linear Algebra included regular lectures that followed the textbook chapters closely. (Student 19 review note 8),Neutral,1
+S19,The lab sessions for Operating Systems covered the standard topics listed in the university curriculum. (Student 19 review note 9),Neutral,1
+S19,The coding projects for Operating Systems covered the standard topics listed in the university curriculum. (Student 19 review note 10),Neutral,1
+S20,Professor made Data Structures engaging and the grading criteria improved my practical skills significantly. (Student 20 review note 1),Positive,2
+S20,Professor made Algorithms engaging and the lectures improved my practical skills significantly. (Student 20 review note 2),Positive,2
+S20,I really enjoyed the coding projects during Data Structures because the explanations were thorough. (Student 20 review note 3),Positive,2
+S20,Professor made Data Structures engaging and the assignments improved my practical skills significantly. (Student 20 review note 4),Positive,2
+S20,Professor made Algorithms engaging and the course slides improved my practical skills significantly. (Student 20 review note 5),Positive,2
+S20,I really enjoyed the coding projects during Operating Systems because the explanations were thorough. (Student 20 review note 6),Positive,2
+S20,"Great experience with Machine Learning, especially how well structured the coding projects turned out to be. (Student 20 review note 7)",Positive,2
+S20,I really enjoyed the lectures during Operating Systems because the explanations were thorough. (Student 20 review note 8),Positive,2
+S20,The grading criteria in Machine Learning were very clear and helpful for understanding core concepts. (Student 20 review note 9),Positive,2
+S20,The assignments in Data Structures were very clear and helpful for understanding core concepts. (Student 20 review note 10),Positive,2
+S20,"Very disappointed with the grading criteria in Linear Algebra, the expectations were never clear. (Student 20 review note 1)",Negative,0
+S20,The workload for Operating Systems was overwhelming and the course slides did not match the syllabus. (Student 20 review note 2),Negative,0
+S20,"Very disappointed with the lectures in Machine Learning, the expectations were never clear. (Student 20 review note 3)",Negative,0
+S20,"Very disappointed with the grading criteria in Data Structures, the expectations were never clear. (Student 20 review note 4)",Negative,0
+S20,"Very disappointed with the grading criteria in Data Structures, the expectations were never clear. (Student 20 review note 5)",Negative,0
+S20,"Very disappointed with the lab sessions in Operating Systems, the expectations were never clear. (Student 20 review note 6)",Negative,0
+S20,The workload for Algorithms was overwhelming and the lab sessions did not match the syllabus. (Student 20 review note 7),Negative,0
+S20,I struggled with Operating Systems because the lab sessions felt rushed and poorly organized. (Student 20 review note 8),Negative,0
+S20,"Very disappointed with the course slides in Algorithms, the expectations were never clear. (Student 20 review note 9)",Negative,0
+S20,The coding projects in Operating Systems were confusing and lacked proper documentation or guidance. (Student 20 review note 10),Negative,0
+S20,The lab sessions for Linear Algebra covered the standard topics listed in the university curriculum. (Student 20 review note 1),Neutral,1
+S20,We completed the course slides in Algorithms according to the weekly schedule. (Student 20 review note 2),Neutral,1
+S20,Data Structures included regular lectures that followed the textbook chapters closely. (Student 20 review note 3),Neutral,1
+S20,Algorithms included regular coding projects that followed the textbook chapters closely. (Student 20 review note 4),Neutral,1
+S20,Linear Algebra included regular lab sessions that followed the textbook chapters closely. (Student 20 review note 5),Neutral,1
+S20,Attendance and assignments for Operating Systems were recorded every week throughout the semester. (Student 20 review note 6),Neutral,1
+S20,Data Structures included regular lab sessions that followed the textbook chapters closely. (Student 20 review note 7),Neutral,1
+S20,Operating Systems included regular course slides that followed the textbook chapters closely. (Student 20 review note 8),Neutral,1
+S20,Data Structures included regular coding projects that followed the textbook chapters closely. (Student 20 review note 9),Neutral,1
+S20,The coding projects for Operating Systems covered the standard topics listed in the university curriculum. (Student 20 review note 10),Neutral,1
