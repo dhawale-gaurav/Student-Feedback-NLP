@@ -30,7 +30,7 @@ An end-to-end NLP sentiment classification pipeline comparing four text represen
 
 ## How to Run
 ```bash
-git clone [https://github.com/dhawale-gaurav/student-feedback-nlp.git](https://github.com/dhawale-gaurav/student-feedback-nlp.git)
+git clone https://github.com/dhawale-gaurav/Student-Feedback-NLP.git 
 cd student-feedback-nlp
 pip install -r requirements.txt
-python src/pipeline.py
+jupyter notebook Student_Feedback.ipynb
